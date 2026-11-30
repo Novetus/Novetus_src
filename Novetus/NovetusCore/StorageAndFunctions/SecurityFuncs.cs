@@ -200,7 +200,12 @@ namespace Novetus.Core
             "349178719C6ADFB90676212B40221611",
             "745F6A5E669F1667C5A4FD494B088908",
             "6DF9888ED77BA8EA2A78C5DAD5C77F6C",
-            "0071B6A01EB7A6C19229707F286DB169"
+            "0071B6A01EB7A6C19229707F286DB169",
+            "28DAEE4BD228FB0C355C9BBFD8097FD3",
+            "2C6A682034A03FD7CA9F064A1812031C",
+            "A68804FE24419B7CF6758D37F0C140F7",
+            "8F9D0DAB16027B67049DB72F27456EF8",
+            "7F682D95CAF908FDAB656614D030C21F"
         };
 
 		private static void WorkerDoWork(Process exe, ScriptType type, int time, BackgroundWorker worker, string clientname, string mapname)
