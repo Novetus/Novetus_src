@@ -1,3 +1,7 @@
+EDGE Snapshot v26.9830.2
+Fixes:
+- The Superball DLL no longer requires any dependencies to run.
+---------------------------------------------------------------------------
 EDGE Snapshot v26.9830.1
 Enhancements:
 - Added an additional anti-exploit system nicknamed Superball that blocks exploits that are not included in the anti-exploit database or blocks exploits that completely bypass the normal anti-exploit system.
