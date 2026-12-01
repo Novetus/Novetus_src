@@ -206,7 +206,7 @@ LRESULT CALLBACK HookEventHandler( HWND hWnd, unsigned int uMsg, WPARAM wParam, 
     return DefWindowProcShared( hWnd, uMsg, wParam, lParam );
 }
 
-void HookWindow(HWND hWnd)
+void HookWindow( HWND hWnd )
 {
     if ( !IsWindow( hWnd ) )
         return;
@@ -248,7 +248,7 @@ int CALLBACK EnumTopWindowsProc( HWND hWnd, LPARAM lParam )
 }
 
 // initalizes the anti-exploit
-extern "C" __declspec( dllexport ) ULONG WINAPI InitializeSuperball( LPVOID lpParam )
+extern "C" __declspec(dllexport) ULONG WINAPI InitializeSuperball( LPVOID lpParam )
 {
     ULONG pid = GetCurrentProcessId();
 
