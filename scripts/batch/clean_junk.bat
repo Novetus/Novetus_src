@@ -2,6 +2,8 @@
 del /S *.pdb
 del /S *.log
 del /S *.bak
+del /S *.exp
+del /S *.lib
 del /s /q maps\*.rbxl
 
 del /s /q config\servers.txt

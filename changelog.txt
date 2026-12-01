@@ -1,3 +1,11 @@
+EDGE Snapshot v26.9830.1
+Enhancements:
+- Added an additional anti-exploit system nicknamed Superball that blocks exploits that are not included in the anti-exploit database or blocks exploits that completely bypass the normal anti-exploit system.
+---------------------------------------------------------------------------
+EDGE Snapshot v26.9829.1
+Enhancements:
+- Updated anti-exploit database.
+---------------------------------------------------------------------------
 EDGE Snapshot v26.9818.1
 Enhancements:
 - Set the default DataSendRate from 30 to 60 on 2009-2012 clients.

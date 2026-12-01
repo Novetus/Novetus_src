@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Novetus.Launcher", "Novetus
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Novetus.URI", "NovetusURI\Novetus.URI.csproj", "{917B30DE-F2C0-4955-B3B9-5BF90C3D01E9}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Superball", "Superball\Superball.vcxproj", "{F5013FAE-0019-4BE0-900D-799FE27B5833}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -43,6 +45,14 @@ Global
 		{917B30DE-F2C0-4955-B3B9-5BF90C3D01E9}.Release|Any CPU.Build.0 = Release|Any CPU
 		{917B30DE-F2C0-4955-B3B9-5BF90C3D01E9}.ReleasePrivate|Any CPU.ActiveCfg = ReleasePrivate|Any CPU
 		{917B30DE-F2C0-4955-B3B9-5BF90C3D01E9}.ReleasePrivate|Any CPU.Build.0 = ReleasePrivate|Any CPU
+		{F5013FAE-0019-4BE0-900D-799FE27B5833}.Debug|Any CPU.ActiveCfg = Debug|Win32
+		{F5013FAE-0019-4BE0-900D-799FE27B5833}.Debug|Any CPU.Build.0 = Debug|Win32
+		{F5013FAE-0019-4BE0-900D-799FE27B5833}.DebugPrivate|Any CPU.ActiveCfg = Debug|Win32
+		{F5013FAE-0019-4BE0-900D-799FE27B5833}.DebugPrivate|Any CPU.Build.0 = Debug|Win32
+		{F5013FAE-0019-4BE0-900D-799FE27B5833}.Release|Any CPU.ActiveCfg = Release|Win32
+		{F5013FAE-0019-4BE0-900D-799FE27B5833}.Release|Any CPU.Build.0 = Release|Win32
+		{F5013FAE-0019-4BE0-900D-799FE27B5833}.ReleasePrivate|Any CPU.ActiveCfg = Release|Win32
+		{F5013FAE-0019-4BE0-900D-799FE27B5833}.ReleasePrivate|Any CPU.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

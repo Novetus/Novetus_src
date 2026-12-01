@@ -36,12 +36,6 @@ namespace Novetus.Core
                 if (Util.IsWineRunning())
                     return true;
 
-                bool isWinXPOr2003 = (Environment.OSVersion.Version.Major == 5 &&
-                    ((Environment.OSVersion.Version.Minor == 1) || (Environment.OSVersion.Version.Minor == 2)));
-
-                if (isWinXPOr2003)
-					return true;
-
                 return WindowsIdentity.GetCurrent().Owner.IsWellKnown(WellKnownSidType.BuiltinAdministratorsSid); 
 			} 
 		}
@@ -170,7 +164,7 @@ namespace Novetus.Core
                 WorkerKill(exe, type, time, worker, clientname, mapname);
                 exe.Kill();
                 Client.ResetScripts();
-                System.Windows.Forms.MessageBox.Show("Novetus has potentially detected a DLL Injection. If you believe this is in error, report this error. If you actually did inject a DLL, get a job at Arby's.", "Novetus - Security Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                System.Windows.Forms.MessageBox.Show("Novetus has potentially detected a DLL Injection, modification of critical security files, or cannot find critical security files. If you believe this is in error, report this error. If you actually did intentionally trigger this warning, get a job at Arby's.", "Novetus - Security Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -208,7 +202,7 @@ namespace Novetus.Core
             "7F682D95CAF908FDAB656614D030C21F"
         };
 
-		private static void WorkerDoWork(Process exe, ScriptType type, int time, BackgroundWorker worker, string clientname, string mapname)
+        private static void WorkerDoWork(Process exe, ScriptType type, int time, BackgroundWorker worker, string clientname, string mapname)
 		{
 			//add a smaller delay time so the client can load fully.
 			//based of half the time of the initial ClientLaunchTime.
@@ -217,7 +211,9 @@ namespace Novetus.Core
 
             if (exe.IsRunning())
 			{
-                int moduleCountOnAppLaunch = 0;
+#if !BASICLAUNCHER
+                SuperballStatus superballShot = SuperballStatus.SUPERBALL_INVALID;
+#endif
 
                 while (exe.IsRunning())
 				{
@@ -293,6 +289,18 @@ namespace Novetus.Core
                                 return;
                             }
                         }
+
+#if !BASICLAUNCHER
+                        if (superballShot != SuperballStatus.SUPERBALL_LOADED)
+                        {
+                            superballShot = Superball.ShootSuperball(exe);
+                            if (superballShot == SuperballStatus.SUPERBALL_FAILED)
+                            {
+                                AEKill(exe, type, time, worker, clientname, mapname);
+                                return;
+                            }
+                        }
+#endif
                     }
 
                     SetWindowText(exe.MainWindowHandle, windowText);
@@ -384,5 +392,5 @@ namespace Novetus.Core
             return true;
         }
     }
-	#endregion
+#endregion
 }
